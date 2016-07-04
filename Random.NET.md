@@ -2,5 +2,4 @@
 
 Previous version of library is _Some_.
 
-Library is tested and used by many users.
-
+Library generates random values for all predefined values. 
