@@ -1,1 +1,15 @@
-Generates random alphanumeric char e.g `s`,`C`,'1'
+Generates random alphanumeric char e.g `s`,`C`,`1`<br\>
+It's generated from array `ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789`<br\>
+If you put range between `c` and `F` it will throw an exception.<br\>
+
+`new RandomAlphanumericCharGenerator()`<br\>
+- default without any parameters<br\>
+
+`RandomAlphanumericCharGenerator(int seed)`<br\>
+- with initial seed value <br\>
+
+`char randomValue = randomCharacter.GenerateValue('c', '1');`<br\>
+- generates random char between `c` and `1`<br\>
+
+`char randomValue = randomCharacter.GenerateValue();``<br\>
+- generates random value from `ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789`
