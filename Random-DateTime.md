@@ -1,9 +1,9 @@
 Generates random date.<br\>
 
-`RandomDateTimeGenerator(int seed)`<br\>
+`new RandomDateTimeGenerator(int seed)`<br\>
 - new with init seed value<br\>
 
-`RandomDateTimeGenerator()`<br\>
+`new RandomDateTimeGenerator()`<br\>
 - new with default seed value<br\>
 
 `DateTime randomValue = randomDateTime.GenerateValue(minValue, maxValue);`<br\>
