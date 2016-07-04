@@ -1,0 +1,1 @@
+Generates random alphanumeric char e.g `s`,`C`,'1'
