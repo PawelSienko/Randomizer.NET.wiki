@@ -1,7 +1,7 @@
 Generates random date and time.<br\>
 
 `new RandomDateTimeGenerator(int seed)`<br\>
-- new with init seed value<br\><br\>
+- new random generator with seed value<br\><br\>
 
 `new RandomDateTimeGenerator()`<br\>
 - new random generator with default seed<br\><br\>
