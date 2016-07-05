@@ -4,7 +4,7 @@ Generates random decimal value.
 - new random generator with default seed<br\><br\>
 
 `new RandomDecimalGenerator(int seed)`<br\>
-- new with intial seed<br\><br\>
+- new random generator with seed value<br\><br\>
 
 `decimal randomValue = randomDecimal.GenerateValue(minValue, maxValue);`<br\>
 - random decimal value within provided range<br\><br\>
