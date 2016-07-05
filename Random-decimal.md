@@ -1,7 +1,7 @@
 Generates random decimal value.
 
 `new RandomDecimalGenerator()`<br\>
-- default constructor<br\><br\>
+- new random generator with default seed<br\><br\>
 
 `new RandomDecimalGenerator(int seed)`<br\>
 - new with intial seed<br\><br\>
