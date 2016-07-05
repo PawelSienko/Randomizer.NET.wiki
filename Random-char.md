@@ -3,7 +3,7 @@ It's generated from array `ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0
 If you put range between `c` and `F` it will throw an exception.<br\><br\>
 
 `new RandomAlphanumericCharGenerator()`<br\>
-- default without any parameters<br\><br\>
+- new random generator with default seed<br\><br\>
 
 `new RandomAlphanumericCharGenerator(int seed)`<br\>
 - with initial seed value <br\><br\>
