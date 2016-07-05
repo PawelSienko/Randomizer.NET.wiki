@@ -1,4 +1,4 @@
-Generates random decimal value.
+Generates random decimal value e.g. `-50344247752507714794312074293M`
 
 `new RandomDecimalGenerator()`<br\>
 - new random generator with default seed<br\><br\>
