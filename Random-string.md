@@ -1,7 +1,7 @@
 Generates chars `[a-Z] or [0-9]` e.g. `aSw3d1`
 
 `new RandomAlphanumericStringGenerator()` <br\>
-- parameterless constructor <br\>
+- new random generator with default seed<br\>
 
 `new RandomAlphanumericStringGenerator(int seed)`<br\>
 - with seed value <br\>
