@@ -1,4 +1,4 @@
-Generates random long value.
+Generates random long value e.g. `-5860841804243126272`
 
 `new RandomLongGenerator()`<br\>
 - new random generator with default seed<br\><br\>
