@@ -6,7 +6,7 @@ If you put range between `c` and `F` it will throw an exception.<br\><br\>
 - new random generator with default seed<br\><br\>
 
 `new RandomAlphanumericCharGenerator(int seed)`<br\>
-- with initial seed value <br\><br\>
+- new random generator with seed value<br\><br\>
 
 `char randomValue = randomCharacter.GenerateValue('c', '1');`<br\>
 - generates random char between `c` and `1`<br\><br\>
