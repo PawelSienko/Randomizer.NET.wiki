@@ -1,16 +1,16 @@
 Generates random decimal value.
 
 `new RandomDecimalGenerator()`<br\>
-- default constructor<br\>
+- default constructor<br\><br\>
 
 `new RandomDecimalGenerator(int seed)`<br\>
-- intial seed<br\>
+- new with intial seed<br\><br\>
 
 `decimal randomValue = randomDecimal.GenerateValue(minValue, maxValue);`<br\>
-- random decimal value within provided range<br\>
+- random decimal value within provided range<br\><br\>
 
 `decimal randomValue = randomDecimal.GenerateNegativeValue();`<br\>
-- random negative decimal value <br\>
+- random negative decimal value <br\><br\>
 
 `decimal randomValue = randomDecimal.GeneratePositiveValue();`<br\>
-- random positive decimal value<br\>
+- random positive decimal value<br\><br\>
