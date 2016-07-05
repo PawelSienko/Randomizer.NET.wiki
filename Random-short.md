@@ -1,4 +1,4 @@
-Generates random short value. <br\><br\>
+Generates random short value e.g. `-30541` <br\><br\>
 
 `new RandomShortGenerator()`<br\>
 - new random generator with default seed<br\><br\>
