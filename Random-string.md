@@ -4,7 +4,7 @@ Generates chars `[a-Z] or [0-9]` e.g. `aSw3d1`
 - new random generator with default seed<br\>
 
 `new RandomAlphanumericStringGenerator(int seed)`<br\>
-- with seed value <br\>
+- new random generator with seed value<br\><br\>
 
 `string randomValue = randomAlphanumericString.GenerateValue();` <br\>
 - random string with 25 characters.
