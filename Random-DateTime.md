@@ -4,7 +4,7 @@ Generates random date and time.<br\>
 - new with init seed value<br\><br\>
 
 `new RandomDateTimeGenerator()`<br\>
-- new with default seed value<br\><br\>
+- new random generator with default seed<br\><br\>
 
 `DateTime randomValue = randomDateTime.GenerateValue(minValue, maxValue);`<br\>
 - date and time between min and max value where min and max is `DateTime` type<br\><br\>
