@@ -1,4 +1,4 @@
-Generates random float value. <br\><br\>
+Generates random float value, e.g. `-2.16226875E+38` <br\><br\>
 
 `new RandomFloatGenerator()`<br\>
 - new random generator with default seed<br\><br\>
