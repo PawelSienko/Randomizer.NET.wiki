@@ -7,10 +7,10 @@ Generates random double value e.g. `-5.0686352698655374E+306` <br\><br\>
 - new random generator with seed value<br\><br\>
 
 `decimal randomValue = randomDecimal.GenerateValue(minValue, maxValue);`<br\>
-- generates decimal between min and max value<br\><br\>
+- generates `double` between min and max value<br\><br\>
 
 `decimal randomValue = randomDecimal.GenerateNegativeValue();`<br\>
-- generates random negative decimal value<br\><br\>
+- generates random negative `double` value<br\><br\>
 
 `decimal randomValue = randomDecimal.GeneratePositiveValue();`<br\>
-- generates random positive decimal value<br\><br\>
+- generates random positive `double` value<br\><br\>
