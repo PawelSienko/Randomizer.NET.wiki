@@ -1,4 +1,4 @@
-Generates random long value e.g. `-5860841804243126272`
+Generates random `long` value.
 
 `new RandomLongGenerator()`<br\>
 - new random generator with default seed<br\><br\>
@@ -7,10 +7,10 @@ Generates random long value e.g. `-5860841804243126272`
 - new random generator with seed value<br\><br\>
 
 `long randomValue = randomLong.GenerateValue(minValue, maxValue);`<br\>
-- random long value within provided range<br\><br\>
+- random `long` value within provided range<br\><br\>
 
 `long randomValue = randomLong.GenerateNegativeValue();`<br\>
-- random negative long value <br\><br\>
+- random negative `long` value <br\><br\>
 
 `long randomValue = randomLong.GeneratePositiveValue();`<br\>
-- random positive long value<br\><br\>
+- random positive `long` value<br\><br\>
