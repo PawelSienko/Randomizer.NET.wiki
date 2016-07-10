@@ -1,4 +1,4 @@
-Generates random double value e.g. `-5.0686352698655374E+306` <br\><br\>
+Generates random `double` value. <br\><br\>
 
 `new RandomDecimalGenerator()`<br\>
 - new random generator with default seed<br\><br\>
