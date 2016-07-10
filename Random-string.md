@@ -1,4 +1,4 @@
-Generates chars `[a-Z] or [0-9]` e.g. `aSw3d1`
+Generates random `string` with alphanumeric chars `[a-Z] or [0-9]`.
 
 `new RandomAlphanumericStringGenerator()` <br\>
 - new random generator with default seed<br\>
@@ -7,13 +7,13 @@ Generates chars `[a-Z] or [0-9]` e.g. `aSw3d1`
 - new random generator with seed value<br\><br\>
 
 `string randomValue = randomAlphanumericString.GenerateValue();` <br\>
-- random string with 25 characters.
+- random `string` with 25 characters.
 
 `string randomValue = randomAlphanumericString.GenerateValue(100);`<br\>
-- random string with 100 characters
+- random `string` with 100 characters
 
 `string randomValue = randomAlphanumericString.GenerateLowerCaseValue(100);`<br\>
-- random lowercase string with 100 character
+- random lowercase `string` with 100 character
 
 `string randomValue = randomAlphanumericString.GenerateUpperCaseValue(100);`<br\>
-- random uppercase string with 100 characters
+- random uppercase `string` with 100 characters
