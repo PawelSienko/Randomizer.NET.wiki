@@ -1,5 +1,5 @@
 Generates random date and time.<br\>
-**It's accurate to 1 second. **<br\>
+It's accurate to 1 second.<br\>
 
 `new RandomDateTimeGenerator(int seed)`<br\>
 - new random generator with seed value<br\><br\>
