@@ -1,4 +1,4 @@
-Generates random alphanumeric char e.g `s`,`C`,`1`<br\>
+Generates random alphanumeric `char`<br\>
 It's generated from array `ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789`<br\>
 e.g
 If you put range between `c` and `F` **it will throw an exception.**<br\><br\>
