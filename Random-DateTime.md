@@ -11,8 +11,8 @@ It's accurate to 1 second.<br\>
 - date and time between min and max value where min and max is `DateTime` type<br\><br\>
 
 `DateTime randomValue = randomDateTime.GenerateNegativeValue();`<br\>
-- random past date and time <br\><br\>
+- random past `DateTime` <br\><br\>
 
 `DateTime randomValue = randomDateTime.GeneratePositiveValue();`<br\>
-- random future date and time<br\>
+- random future `DateTime`<br\>
  
