@@ -4,4 +4,4 @@ Library to generate random values for predefined types in .NET.
 
 Fully tested - **10 million tests per each type every day.**
 
-![Random data ](http://static1.squarespace.com/static/54652521e4b0045935420a6c/t/548dee03e4b0f1b25cb560d5/1418587652009/Data.jpg?format=1500w)
+![Random data ](http://wallpapers.ae/wp-content/uploads/2014/12/Binary-Digits-HD-Wallpapers.jpg)
