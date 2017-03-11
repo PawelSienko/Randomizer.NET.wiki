@@ -15,5 +15,5 @@ Generates random `string` with alphanumeric chars `[a-Z] or [0-9]`.
 `string randomValue = randomAlphanumericString.GenerateLowerCaseValue(100);`<br\>
 - random lowercase `string` with 100 character
 
-`string randomValue = randomAlphanumericString.GenerateUpperCaseValue(100);`<br\>
-- random uppercase `string` with 100 characters
+`string randomValue = randomAlphanumericString.GenerateValueWithout(25,'f','Z','1');`<br\>
+- random string with excluded characters e.g. 'f','Z','1'.
