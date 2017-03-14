@@ -1,16 +1,16 @@
-Generates random `short` value.<br\><br\>
+Generates random `short` value.
 
-`new RandomShortGenerator()`<br\>
-- new random generator with default seed<br\><br\>
+`new RandomShortGenerator()`
+- new random generator with default seed
 
-`new RandomShortGenerator(int seed)`<br\>
-- new random generator with seed value<br\><br\>
+`new RandomShortGenerator(int seed)`
+- new random generator with seed value
 
-`short randomValue = randomShort.GenerateValue(minValue, maxValue);`<br\>
-- generates `short` between min and max value<br\><br\>
+`short randomValue = randomShort.GenerateValue(minValue, maxValue);`
+- generates `short` between min and max value
 
-`short randomValue = randomShort.GenerateNegativeValue();`<br\>
-- generates random negative `short` value<br\><br\>
+`short randomValue = randomShort.GenerateNegativeValue();`
+- generates random negative `short` value
 
-`short randomValue = randomShort.GeneratePositiveValue();`<br\>
-- generates random positive `short` value<br\>
+`short randomValue = randomShort.GeneratePositiveValue();`
+- generates random positive `short` value
