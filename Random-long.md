@@ -1,16 +1,16 @@
 Generates random `long` value.
 
-`new RandomLongGenerator()`<br\>
-- new random generator with default seed<br\><br\>
+`new RandomLongGenerator()`
+- new random generator with default seed
 
-`new RandomLongGenerator(int seed)`<br\>
-- new random generator with seed value<br\><br\>
+`new RandomLongGenerator(int seed)`
+- new random generator with seed value
 
-`long randomValue = randomLong.GenerateValue(minValue, maxValue);`<br\>
-- random `long` value within provided range<br\><br\>
+`long randomValue = randomLong.GenerateValue(minValue, maxValue);`
+- random `long` value within provided range
 
-`long randomValue = randomLong.GenerateNegativeValue();`<br\>
-- random negative `long` value <br\><br\>
+`long randomValue = randomLong.GenerateNegativeValue();`
+- random negative `long` value 
 
-`long randomValue = randomLong.GeneratePositiveValue();`<br\>
-- random positive `long` value<br\><br\>
+`long randomValue = randomLong.GeneratePositiveValue();`
+- random positive `long` value
