@@ -1,18 +1,18 @@
-Generates random `DateTime`.<br\>
-It's accurate to 1 second.<br\>
+Generates random `DateTime`.
+It's accurate to 1 second.
 
-`new RandomDateTimeGenerator(int seed)`<br\>
-- new random generator with seed value<br\><br\>
+`new RandomDateTimeGenerator(int seed)`
+- new random generator with seed value
 
-`new RandomDateTimeGenerator()`<br\>
-- new random generator with default seed<br\><br\>
+`new RandomDateTimeGenerator()`
+- new random generator with default seed
 
-`DateTime randomValue = randomDateTime.GenerateValue(minValue, maxValue);`<br\>
-- date and time between min and max value where min and max is `DateTime` type<br\><br\>
+`DateTime randomValue = randomDateTime.GenerateValue(minValue, maxValue);`
+- date and time between min and max value where min and max is `DateTime` type
 
-`DateTime randomValue = randomDateTime.GenerateNegativeValue();`<br\>
-- random past `DateTime` <br\><br\>
+`DateTime randomValue = randomDateTime.GenerateNegativeValue();`
+- random past `DateTime` 
 
-`DateTime randomValue = randomDateTime.GeneratePositiveValue();`<br\>
-- random future `DateTime`<br\>
+`DateTime randomValue = randomDateTime.GeneratePositiveValue();`
+- random future `DateTime`
  
