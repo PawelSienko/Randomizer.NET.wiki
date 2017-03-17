@@ -16,7 +16,7 @@ Generates random string including characters **from UTF8.**
 - random lowercase string with 100 character
 
 `string randomValue = randomString.GenerateUpperCaseValue(100);`
-- random uppercasestring with 100 character
+- random uppercase string with 100 character
 
 `string randomValue = randomString.GenerateValueWithout(25,'$','@','-','1','W','f');`
 - random string with excluded characters e.g. **$, @, -, 1, W, f**
