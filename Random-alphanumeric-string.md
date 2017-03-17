@@ -1,10 +1,10 @@
 Generates random `string` with alphanumeric chars `[a-Z] or [0-9]`.
 
 `new RandomAlphanumericStringGenerator()` 
-- new random generator with default seed<br\>
+- new random generator with default seed
 
 `new RandomAlphanumericStringGenerator(int seed)`
-- new random generator with seed value<br\><br\>
+- new random generator with seed value
 
 `string randomValue = randomAlphanumericString.GenerateValue();`
 - random `string` with 25 characters.
