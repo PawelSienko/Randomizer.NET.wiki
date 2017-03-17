@@ -12,5 +12,5 @@ If you put range between `c` and `F` **it will throw an exception.**
 `char randomValue = randomCharacter.GenerateValue('c', '1');`
 - generates random `char` between `c` and `1`
 
-`char randomValue = randomCharacter.GenerateValue();``
+`char randomValue = randomCharacter.GenerateValue();`
 - generates random `char` from `ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789` array
