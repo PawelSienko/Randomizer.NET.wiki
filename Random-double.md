@@ -1,16 +1,16 @@
 Generates random `double` value. 
 
-`new RandomDecimalGenerator()`
+`new RandomDoubleGenerator()`
 - new random generator with default seed
 
-`new RandomDecimalGenerator(int seed)`
+`new RandomDoubleGenerator(int seed)`
 - new random generator with seed value
 
-`decimal randomValue = randomDecimal.GenerateValue(minValue, maxValue);`
+`double randomValue = randomDouble.GenerateValue(minValue, maxValue);`
 - generates `double` between min and max value
 
-`decimal randomValue = randomDecimal.GenerateNegativeValue();`
+`double randomValue = randomDouble.GenerateNegativeValue();`
 - generates random negative `double` value
 
-`decimal randomValue = randomDecimal.GeneratePositiveValue();`
+`double randomValue = randomDouble.GeneratePositiveValue();`
 - generates random positive `double` value
