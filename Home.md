@@ -6,6 +6,4 @@ Fully tested - **10 million tests per each type every day.**
 
 Found a bug? Tell me about it: sienko.pawel@gmail.com
 
-![Random data ](http://wallpapers.ae/wp-content/uploads/2014/12/Binary-Digits-HD-Wallpapers.jpg)
-
 
